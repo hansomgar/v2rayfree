@@ -1,4 +1,4 @@
-# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-24 13:51:18  
+# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-25 05:09:32  
 ## 免费节点及订阅地址：
 
 > 优质节点每天实时测速更新，6小时更新一次
@@ -6,8 +6,8 @@
 ### 免费节点列表：(这里最多只显示20个节点，其他免费节点请扫描永久订阅地址)
 
 ```  
-vless://d59ebc9b-7dbb-4794-a033-c6688b986d70@195.123.213.218:443?type=tcp&security=reality&sni=www.cloudflare.com&flow=xtls-rprx-vision&pbk=yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw&sid=3893b2c91ed5b2e3&fp=firefox#GB%20VLESS-01%20%7C%20free-nodes
-vmess://eyJ2IjoiMiIsInBzIjoiVVMgVk1FU1MtMDIgfCBmcmVlLW5vZGVzIiwiYWRkIjoiMTg1LjIxNS4xMzIuOCIsInBvcnQiOjEyNzAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
+vmess://eyJ2IjoiMiIsInBzIjoiR0IgVk1FU1MtMDEgfCBmcmVlLW5vZGVzIiwiYWRkIjoiMTIwLjQ4LjEzMy4xNjIiLCJwb3J0IjoxMDA4NiwiaWQiOiJjMjczOTAwNy0wYjQ1LTQ3OTktOGM4Zi02MzI2NTk2NWQ5MjYiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIvIiwidGxzIjoibm9uZSIsInNuaSI6IiJ9
+vless://54a84681-99f5-4cff-b42a-832746b0877d@[2606:4700:99eb::b2db:ea12]:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com&fp=chrome#GB%20VLESS-02%20%7C%20free-nodes
 vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.103:443?security=reality&type=tcp&sni=anytype.io&fp=chrome&flow=xtls-rprx-vision&sid=eb3f70d5c2adb308&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&encryption=none#DE%20VLESS-03%20%7C%20free-nodes
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#DE%20SS-04%20%7C%20free-nodes
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#DE%20SS-05%20%7C%20free-nodes
