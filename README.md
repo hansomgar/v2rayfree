@@ -1,4 +1,4 @@
-# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-26 13:13:03  
+# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-27 03:58:37  
 ## 免费节点及订阅地址：
 
 > 优质节点每天实时测速更新，6小时更新一次
@@ -6,11 +6,11 @@
 ### 免费节点列表：(这里最多只显示20个节点，其他免费节点请扫描永久订阅地址)
 
 ```  
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?sni=api.push.apple.com&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&insecure=1#GB%20HY2-01%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.213.27:19999#GB%20SS-02%20%7C%20free-nodes
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?type=tcp&security=reality&sni=6d0d3ct.se5.h1clayd.shop&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&fp=firefox#GB%20VLESS-03%20%7C%20free-nodes
-vless://5d01aab9-4daf-4d0b-b4b7-467774895419@164.138.2.35:8443?security=reality&type=tcp&sni=apple.com&fp=edge&flow=xtls-rprx-vision&sid=6ba85179e30d4fc2&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#GB%20VLESS-04%20%7C%20free-nodes
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.61:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#GB%20VLESS-05%20%7C%20free-nodes
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.25:52014?type=tcp&security=reality&sni=cloudflare.com&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random#GB%20VLESS-01%20%7C%20free-nodes
+vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@178.20.46.61:2053?type=tcp&security=reality&sni=spbu.ru&flow=xtls-rprx-vision&pbk=e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ&sid=be6f7f3b9e3a816c&fp=qq#GB%20VLESS-02%20%7C%20free-nodes
+vmess://eyJ2IjoiMiIsInBzIjoiR0IgVk1FU1MtMDMgfCBmcmVlLW5vZGVzIiwiYWRkIjoiMTUxLjI0NC4yMTMuMzMiLCJwb3J0IjoxMTM3MSwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?type=tcp&security=reality&sni=6d0d3ct.se5.h1clayd.shop&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&fp=chrome&allowInsecure=1#GB%20VLESS-04%20%7C%20free-nodes
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#GB%20VLESS-05%20%7C%20free-nodes
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#DE%20SS-06%20%7C%20free-nodes
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#DE%20SS-07%20%7C%20free-nodes
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999?#DE%20SS-08%20%7C%20free-nodes
